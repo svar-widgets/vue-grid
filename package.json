@@ -1,6 +1,6 @@
 {
   "name": "@svar-ui/vue-grid",
-  "version": "2.7.7",
+  "version": "2.7.8",
   "description": "SVAR Vue Grid library",
   "productTag": "grid",
   "type": "module",
@@ -35,9 +35,9 @@
     "dist-full/index.css"
   ],
   "dependencies": {
-    "@svar-ui/grid-data-provider": "2.7.6",
-    "@svar-ui/grid-locales": "2.7.6",
-    "@svar-ui/grid-store": "2.7.6",
+    "@svar-ui/grid-data-provider": "2.7.7",
+    "@svar-ui/grid-locales": "2.7.7",
+    "@svar-ui/grid-store": "2.7.7",
     "@svar-ui/lib-dom": "0.14.2",
     "@svar-ui/lib-state": "1.10.1",
     "@svar-ui/lib-vue": "1.1.1",
@@ -50,7 +50,7 @@
     "vue": "^3.0.0"
   },
   "devDependencies": {
-    "@svar-ui/core-locales": "2.6.2",
+    "@svar-ui/core-locales": "2.6.3",
     "@svar-ui/vue-comments": "2.6.2",
     "@svar-ui/vue-editor": "2.7.1",
     "@svar-ui/vue-filter": "2.6.2",
